@@ -1,0 +1,8 @@
+body.dark {
+    background: #1e1e1e;
+    color: white;
+}
+
+body.dark .task-item {
+    background: #333;
+}
